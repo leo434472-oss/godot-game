@@ -11,7 +11,7 @@ var max_health: int
 var player_health: int 
 var is_reloading: bool = false 
 @onready var camera: Camera2D = $Camera2D
-var regen_rate : float = 1.5
+var regen_rate : float = 1
 func _ready() -> void:
 	speed = Stats.speed
 	max_health = Stats.max_health
@@ -89,4 +89,4 @@ func showMuzzleFlash():
 
 func _on_regen_timer_timeout() -> void:
 	if player_health < Stats.max_health:
-		player_health += 5
+		player_health += 1

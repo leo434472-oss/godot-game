@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dtfaoxviqceoo" path="res://Player/player.gd" id="1_k53q1"]
 [ext_resource type="PackedScene" uid="uid://bxidj17klfg1n" path="res://Player/bullet.tscn" id="2_fhl08"]
-[ext_resource type="Texture2D" uid="uid://chiqb7lk3bg3d" path="res://Sprites/PlayerSprite.png" id="4_od3ui"]
+[ext_resource type="Texture2D" uid="uid://1m54bmd5amx2" path="res://glock19.webp" id="4_od3ui"]
 [ext_resource type="Texture2D" uid="uid://drkoaa05lg6j4" path="res://Sprites/MuzzleFlash.png" id="5_fhl08"]
 [ext_resource type="AudioStream" uid="uid://3kxuto1xs6s8" path="res://Sounds/eaglaxle-gun-shot-1-530788.mp3" id="6_vtle1"]
 [ext_resource type="AudioStream" uid="uid://dyx1kmdb4jbxq" path="res://Sounds/dragon-studio-gun-reload-2-511308.mp3" id="7_od3ui"]
@@ -21,13 +21,15 @@ scale = Vector2(0.07, 0.07)
 script = ExtResource("8_00tjw")
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="." unique_id=526872653]
-polygon = PackedVector2Array(-63.636364, -36.363636, 100, -36.363636, 90.90909, 0, 32, 7, 27.272728, 27.272728, -13, 29, -27, 81, -63.636364, 72.72727, -78, 58, -57, 10, -63.636364, 0)
+polygon = PackedVector2Array(-85.71429, -42.857143, 114.28571, -42.857143, 114.28571, 14.285714, 28.571428, 14.285714, 28.571428, 42.857143, -14.285714, 42.857143, -42.857143, 85.71429, -85.71429, 85.71429, -100, 71.42857, -71.42857, 14.285714, -85.71429, 14.285714)
 
 [node name="HurtBox" type="Area2D" parent="." unique_id=1278070897 groups=["Player"]]
 scale = Vector2(0.07, 0.07)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="HurtBox" unique_id=1202025982]
-polygon = PackedVector2Array(-63.636364, -36.363636, 100, -36.363636, 90.90909, 0, 32, 7, 27.272728, 27.272728, -13, 29, -27, 81, -63.636364, 72.72727, -78, 58, -57, 10, -63.636364, 0)
+position = Vector2(30.669678, -135.49457)
+scale = Vector2(15.764735, 15.215227)
+polygon = PackedVector2Array(-79.61817, -31.333761, 101.618164, -31.333761, 101.618164, 22.31818, 23.945444, 22.31818, 23.945444, 49.14415, -14.890914, 49.14415, -40.78182, 89.38311, -66.67272, 89.38311, -92.56363, 75.97012, -66.67272, 22.31818, -79.61817, 8.905195)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2040237533]
 position = Vector2(11.999998, 19)
@@ -35,21 +37,23 @@ scale = Vector2(0.27265626, 0.2539063)
 texture = ExtResource("4_od3ui")
 
 [node name="Muzzle" type="Marker2D" parent="." unique_id=930635594]
-position = Vector2(0.71, -26)
+position = Vector2(114.28571, -14.285712)
 scale = Vector2(0.07, 0.07)
 
 [node name="MuzzleFlash" type="Sprite2D" parent="Muzzle" unique_id=1794206159]
 visible = false
-position = Vector2(126.4, 0)
+position = Vector2(100, 0)
 scale = Vector2(1.2187501, 1)
 texture = ExtResource("5_fhl08")
 
 [node name="ShootSound" type="AudioStreamPlayer2D" parent="Muzzle" unique_id=1511321272]
+position = Vector2(1826.5919, 167.34695)
 scale = Vector2(0.07, 0.07)
 stream = ExtResource("6_vtle1")
 volume_db = 3.914
 
 [node name="ReloadSound" type="AudioStreamPlayer2D" parent="Muzzle" unique_id=343917044]
+position = Vector2(1622.5103, 167.34695)
 scale = Vector2(0.07, 0.07)
 stream = ExtResource("7_od3ui")
 volume_db = -15.656

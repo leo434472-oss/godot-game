@@ -1,7 +1,7 @@
 extends CharacterBody2D
 var killcount : int = 0
 var enemy_normal_speed = 30
-var enemy_normal_health :int= 100
+var enemy_normal_health :int= 50
 var enemy_normal_damage :int = 15
 func _ready() -> void:
 	pass
