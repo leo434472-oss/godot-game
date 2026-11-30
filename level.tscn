@@ -14,7 +14,7 @@
 size = Vector2(204.99997, 226.99997)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_km5ld"]
-size = Vector2(217.49992, 177.49998)
+size = Vector2(218.26321, 177.49998)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i2t4f"]
 size = Vector2(237.74997, 177.49998)
@@ -81,8 +81,8 @@ scale = Vector2(0.94, 0.94)
 shape = SubResource("RectangleShape2D_0r1o6")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="Backround/Buldings" unique_id=615966113]
-position = Vector2(-359.74994, 908.625)
-scale = Vector2(0.94, 0.94)
+position = Vector2(-360.10876, 908.62494)
+scale = Vector2(0.93999994, 0.94)
 shape = SubResource("RectangleShape2D_km5ld")
 
 [node name="CollisionShape2D8" type="CollisionShape2D" parent="Backround/Buldings" unique_id=598850079]
@@ -117,9 +117,9 @@ offset_bottom = 40.0
 top_level = true
 layout_mode = 0
 offset_left = 825.0
-offset_top = 587.0
+offset_top = 554.0
 offset_right = 951.0
-offset_bottom = 673.0
+offset_bottom = 640.0
 theme_override_fonts/font = ExtResource("2_0b4ue")
 theme_override_font_sizes/font_size = 100
 
@@ -246,6 +246,30 @@ offset_bottom = -27.0
 theme_override_fonts/font = ExtResource("2_0b4ue")
 theme_override_font_sizes/font_size = 50
 
+[node name="GunChoiceMenu" type="Panel" parent="HUD/UI" unique_id=794686768]
+process_mode = 2
+visible = false
+layout_mode = 0
+offset_left = -21.0
+offset_top = 51.0
+offset_right = 19.0
+offset_bottom = 91.0
+
+[node name="AwpOption" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=735846047]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="Ak47Option" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=295997496]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="ShotgunOption" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=1581852701]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
 [node name="EnemySpawnTimer" type="Timer" parent="." unique_id=1709929050]
 wait_time = 5.0
 
@@ -277,4 +301,7 @@ zoom = Vector2(4, 4)
 [connection signal="pressed" from="HUD/UI/UpgradeButtons/SpeedUp" to="." method="_on_speed_up_pressed"]
 [connection signal="timeout" from="HUD/UI/Timer2" to="." method="_on_timer_2_timeout"]
 [connection signal="pressed" from="HUD/UI/quit_button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="HUD/UI/GunChoiceMenu/AwpOption" to="." method="_on_awp_option_pressed"]
+[connection signal="pressed" from="HUD/UI/GunChoiceMenu/Ak47Option" to="." method="_on_ak_47_option_pressed"]
+[connection signal="pressed" from="HUD/UI/GunChoiceMenu/ShotgunOption" to="." method="_on_shotgun_option_pressed"]
 [connection signal="timeout" from="EnemySpawnTimer" to="." method="_on_timer_timeout"]

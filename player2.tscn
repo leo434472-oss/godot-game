@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://bglrehtu7qh1l"]
+
+[ext_resource type="Script" uid="uid://dsy7fopnm2xy0" path="res://player_2.gd" id="1_bhnal"]
+[ext_resource type="Texture2D" uid="uid://jvx4f1mnfiry" path="res://awp.webp" id="2_uqwy3"]
+[ext_resource type="Texture2D" uid="uid://drkoaa05lg6j4" path="res://Sprites/MuzzleFlash.png" id="3_8caby"]
+[ext_resource type="AudioStream" uid="uid://4dvmjteg0jb" path="res://Sounds/awp_02.mp3" id="4_61wwb"]
+[ext_resource type="AudioStream" uid="uid://bhnwmw0b53fxu" path="res://Sounds/counter-strike-global-offensive-awp-reload-made-with-Voicemod.mp3" id="5_2dedv"]
+[ext_resource type="Script" uid="uid://ljur7xwcwptm" path="res://Player/camera_2d.gd" id="6_uqwy3"]
+
+[node name="Node2D" type="Node2D" unique_id=949845905]
+visible = false
+
+[node name="Player2" type="CharacterBody2D" parent="." unique_id=1191545659]
+script = ExtResource("1_bhnal")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player2" unique_id=798306092]
+position = Vector2(85, 58)
+texture = ExtResource("2_uqwy3")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player2" unique_id=1956848907]
+polygon = PackedVector2Array(-248, -170, 226, -173, 226, -64, 759, -73, 766, -6, 435, 0, 399, 50, 151, 44, 101, 119, -46, 123, -69, 81, -146, 81, -189, 147, -554, 114, -561, -76, -238, -54)
+
+[node name="Hurtbox2" type="Area2D" parent="Player2" unique_id=1606201169]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player2/Hurtbox2" unique_id=647136439]
+polygon = PackedVector2Array(-251, -169, 228, -169, 232, -70, 768, -74, 768, 8, 435, 3, 408, 60, 141, 49, 118, 113, -46, 115, -69, 83, -135, 88, -181, 152, -558, 117, -565, -65, -240, -61)
+
+[node name="Muzzle2" type="Marker2D" parent="Player2" unique_id=675477005]
+position = Vector2(769, -34)
+
+[node name="MuzzleFlash" type="Sprite2D" parent="Player2/Muzzle2" unique_id=454870978]
+visible = false
+position = Vector2(100, 0)
+scale = Vector2(1.2187501, 1)
+texture = ExtResource("3_8caby")
+
+[node name="ShootSoundawp" type="AudioStreamPlayer2D" parent="Player2/Muzzle2" unique_id=1429931851]
+position = Vector2(1826.5919, 167.34695)
+scale = Vector2(0.07, 0.07)
+stream = ExtResource("4_61wwb")
+volume_db = 3.914
+
+[node name="ReloadSoundawp" type="AudioStreamPlayer2D" parent="Player2/Muzzle2" unique_id=1710130781]
+position = Vector2(1622.5103, 167.34695)
+scale = Vector2(0.07, 0.07)
+stream = ExtResource("5_2dedv")
+volume_db = -15.656
+
+[node name="Camera2D" type="Camera2D" parent="Player2" unique_id=2001922218]
+scale = Vector2(0.07, 0.07)
+enabled = false
+zoom = Vector2(9, 9)
+script = ExtResource("6_uqwy3")
+
+[node name="RegenTimer" type="Timer" parent="Player2" unique_id=1709004546]
+wait_time = 3.0
+autostart = true

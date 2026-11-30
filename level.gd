@@ -1,4 +1,3 @@
-
 extends Node2D
 
 const GUN_PLAYER_SCENE: PackedScene = preload("res://Player/player.tscn")
@@ -10,6 +9,7 @@ var total_kills: int = 0
 @onready var kill_label: Label = $HUD/UI/KillCount
 @onready var countdown: Label = $HUD/UI/StartCountdown
 @onready var countdown_time: Timer = $HUD/UI/Timer2
+@onready var gunchoice_menu: Control = $HUD/UI/PowerUpMenu
 
 const enemy_normal_scene: PackedScene = preload("res://Ennemies/enemy_normal.tscn")
 const enemy_fast_scene: PackedScene = preload("res://Ennemies/enemy_fast.tscn")
@@ -40,6 +40,12 @@ var enemy_buff_to_spawn: int = 1
 
 var enemies_alive: int = 0
 var is_spawning_enemies: bool = false
+
+var player_scenes= {
+	"player": preload("res://Player/player.tscn"),
+	"player2": preload("res://player2.tscn")
+}
+
 
 @onready var WaveCount: Label = $HUD/UI/Stats/WaveCount
 @onready var EnemiesAliveCount: Label = $HUD/UI/Stats/EnemiesAliveCount
@@ -204,8 +210,17 @@ func new_wave():
 
 	WaveCount.text = "Wave number: " + str(waves)
 
-	spawn_enemies()
+	
+	if waves % 2 == 0:
+		gunchoice_menu.visible = true
+		get_tree().paused = true
+	else:
+		spawn_enemies()
 
+
+	WaveCount.text = "Wave number: " + str(waves)
+
+	spawn_enemies()
 
 func _killcount(death_pos: Vector2):
 	kill_count += 1
@@ -235,3 +250,15 @@ func _on_health_up_pressed() -> void:
 
 func _on_speed_up_pressed() -> void:
 	upgrade_speed()
+
+
+func _on_awp_option_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_ak_47_option_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_shotgun_option_pressed() -> void:
+	pass # Replace with function body.

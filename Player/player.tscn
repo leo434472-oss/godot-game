@@ -61,7 +61,7 @@ volume_db = -15.656
 [node name="Camera2D" type="Camera2D" parent="." unique_id=957987243]
 scale = Vector2(0.07, 0.07)
 enabled = false
-zoom = Vector2(9.64, 9.64)
+zoom = Vector2(9, 9)
 script = ExtResource("8_od3ui")
 
 [node name="RegenTimer" type="Timer" parent="." unique_id=1076244985]
