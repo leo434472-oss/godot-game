@@ -30,6 +30,60 @@ size = Vector2(205.43744, 270.875)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2orkt"]
 bg_color = Color(0.8745098, 0.09803922, 0.21568628, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vf4ty"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i2t4f"]
+bg_color = Color(0.7413847, 0.7413847, 0.7413844, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.22670764, 0.22670743, 0.22670758, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nxgfd"]
+bg_color = Color(0.9782072, 0.63831484, 0.6032175, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aicyk"]
+bg_color = Color(0.48609197, 0.8043092, 0.82094747, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8b0r0"]
+bg_color = Color(0.48609197, 0.8043092, 0.82094747, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_krcgb"]
 size = Vector2(2310, 102)
 
@@ -139,8 +193,9 @@ layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
 anchor_bottom = 1.0
+offset_left = 14.0
 offset_top = 418.0
-offset_right = 176.0
+offset_right = 340.0
 offset_bottom = 578.0
 grow_vertical = 0
 
@@ -150,19 +205,29 @@ focus_mode = 0
 theme_override_colors/icon_normal_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_0b4ue")
 theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_vf4ty")
 
 [node name="HealthUp" type="Button" parent="HUD/UI/UpgradeButtons" unique_id=728286862]
 layout_mode = 2
 focus_mode = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("2_0b4ue")
 theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_i2t4f")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nxgfd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_aicyk")
 icon = ExtResource("4_km5ld")
 
 [node name="SpeedUp" type="Button" parent="HUD/UI/UpgradeButtons" unique_id=636027224]
 layout_mode = 2
 focus_mode = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("2_0b4ue")
 theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_i2t4f")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_8b0r0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_aicyk")
 icon = ExtResource("6_i2t4f")
 
 [node name="Stats" type="VBoxContainer" parent="HUD/UI" unique_id=1309251616]
