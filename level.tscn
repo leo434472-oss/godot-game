@@ -14,7 +14,7 @@
 size = Vector2(204.99997, 226.99997)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_km5ld"]
-size = Vector2(217.49992, 177.49998)
+size = Vector2(218.26321, 177.49998)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i2t4f"]
 size = Vector2(237.74997, 177.49998)
@@ -135,8 +135,8 @@ scale = Vector2(0.94, 0.94)
 shape = SubResource("RectangleShape2D_0r1o6")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="Backround/Buldings" unique_id=615966113]
-position = Vector2(-359.74994, 908.625)
-scale = Vector2(0.94, 0.94)
+position = Vector2(-360.10876, 908.62494)
+scale = Vector2(0.93999994, 0.94)
 shape = SubResource("RectangleShape2D_km5ld")
 
 [node name="CollisionShape2D8" type="CollisionShape2D" parent="Backround/Buldings" unique_id=598850079]
@@ -171,9 +171,9 @@ offset_bottom = 40.0
 top_level = true
 layout_mode = 0
 offset_left = 825.0
-offset_top = 587.0
+offset_top = 554.0
 offset_right = 951.0
-offset_bottom = 673.0
+offset_bottom = 640.0
 theme_override_fonts/font = ExtResource("2_0b4ue")
 theme_override_font_sizes/font_size = 100
 
@@ -290,6 +290,7 @@ one_shot = true
 autostart = true
 
 [node name="quit_button" type="Button" parent="HUD/UI" unique_id=2137996892]
+process_mode = 3
 layout_mode = 0
 offset_left = 935.0
 offset_top = 34.0
@@ -311,6 +312,35 @@ offset_bottom = -27.0
 theme_override_fonts/font = ExtResource("2_0b4ue")
 theme_override_font_sizes/font_size = 50
 
+[node name="GunChoiceMenu" type="Panel" parent="HUD/UI" unique_id=794686768]
+process_mode = 2
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AwpOption" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=735846047]
+layout_mode = 0
+offset_right = 136.0
+offset_bottom = 100.0
+text = "Sniper rifle
+-Higher damage
+-Pierces ennemy
+-Slower fire rate "
+
+[node name="Ak47Option" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=295997496]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="ShotgunOption" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=1581852701]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+
 [node name="EnemySpawnTimer" type="Timer" parent="." unique_id=1709929050]
 wait_time = 5.0
 
@@ -325,7 +355,7 @@ position = Vector2(1095, -500.375)
 shape = SubResource("RectangleShape2D_61boy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorders" unique_id=1663122176]
-position = Vector2(-31, 706)
+position = Vector2(-35.384617, 706.1539)
 shape = SubResource("RectangleShape2D_1ainy")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="WorldBorders" unique_id=737245569]
@@ -342,4 +372,7 @@ zoom = Vector2(4, 4)
 [connection signal="pressed" from="HUD/UI/UpgradeButtons/SpeedUp" to="." method="_on_speed_up_pressed"]
 [connection signal="timeout" from="HUD/UI/Timer2" to="." method="_on_timer_2_timeout"]
 [connection signal="pressed" from="HUD/UI/quit_button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="HUD/UI/GunChoiceMenu/AwpOption" to="." method="_on_awp_option_pressed"]
+[connection signal="pressed" from="HUD/UI/GunChoiceMenu/Ak47Option" to="." method="_on_ak_47_option_pressed"]
+[connection signal="pressed" from="HUD/UI/GunChoiceMenu/ShotgunOption" to="." method="_on_shotgun_option_pressed"]
 [connection signal="timeout" from="EnemySpawnTimer" to="." method="_on_timer_timeout"]

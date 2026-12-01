@@ -1,4 +1,3 @@
-
 extends Node2D
 
 const GUN_PLAYER_SCENE: PackedScene = preload("res://Player/player.tscn")
@@ -10,6 +9,7 @@ var total_kills: int = 0
 @onready var kill_label: Label = $HUD/UI/KillCount
 @onready var countdown: Label = $HUD/UI/StartCountdown
 @onready var countdown_time: Timer = $HUD/UI/Timer2
+@onready var gunchoice_menu: Control = $HUD/UI/GunChoiceMenu
 
 const enemy_normal_scene: PackedScene = preload("res://Ennemies/enemy_normal.tscn")
 const enemy_fast_scene: PackedScene = preload("res://Ennemies/enemy_fast.tscn")
@@ -40,6 +40,12 @@ var enemy_buff_to_spawn: int = 1
 
 var enemies_alive: int = 0
 var is_spawning_enemies: bool = false
+
+var player_scenes= {
+	"player": preload("res://Player/player.tscn"),
+	"player2": preload("res://player2.tscn")
+}
+
 
 @onready var WaveCount: Label = $HUD/UI/Stats/WaveCount
 @onready var EnemiesAliveCount: Label = $HUD/UI/Stats/EnemiesAliveCount
@@ -176,6 +182,7 @@ func spawn_enemies():
 
 	if enemies_alive == 0:
 		new_wave()
+	await get_tree().create_timer(2, false).timeout 
 
 
 func update_enemies_to_spawn():
@@ -204,8 +211,18 @@ func new_wave():
 
 	WaveCount.text = "Wave number: " + str(waves)
 
-	spawn_enemies()
+	
+	if waves % 2 == 0:
+		
+		gunchoice_menu.visible = true
+		get_tree().paused = true
+	else:
+		spawn_enemies()
 
+
+	WaveCount.text = "Wave number: " + str(waves)
+
+	spawn_enemies()
 
 func _killcount(death_pos: Vector2):
 	kill_count += 1
@@ -235,3 +252,12 @@ func _on_health_up_pressed() -> void:
 
 func _on_speed_up_pressed() -> void:
 	upgrade_speed()
+
+
+func _on_awp_option_pressed() -> void:
+		$".".texture = preload("res://awp.webp")		
+		$CollisionShape2D.shape.size = Vector2(60, 30) 
+		$HurtBox/CollisionShape2D.shape.size = Vector2(60, 30) 
+		Stats.damage+=40
+		$Muzzle/ShootSound.stream = preload("res://Sounds/awp_02.mp3")
+		$Muzzle/ReloadSound.stream = preload("res://Sounds/counter-strike-global-offensive-awp-reload-made-with-Voicemod.mp3")
