@@ -90,13 +90,3 @@ func showMuzzleFlash():
 func _on_regen_timer_timeout() -> void:
 	if player_health < Stats.max_health:
 		player_health += 1
-
-
-var current_gun: String = "default"
-@onready var gun_sprite: Sprite2D = $GunSprite # Replace with your actual gun node name
-
-func change_gun(new_gun: String) -> void:
-	current_gun = new_gun
-	
-	if new_gun == "awp":
-		gun_sprite.texture = preload("res://awp.webp")

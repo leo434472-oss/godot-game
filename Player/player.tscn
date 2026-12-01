@@ -9,27 +9,33 @@
 [ext_resource type="Script" uid="uid://bunuk2gwsjbro" path="res://Player/node_2d.gd" id="8_00tjw"]
 [ext_resource type="Script" uid="uid://ljur7xwcwptm" path="res://Player/camera_2d.gd" id="8_od3ui"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r3u8s"]
+size = Vector2(200, 128.57143)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h3wsx"]
+size = Vector2(2908.1633, 1938.7754)
+
 [node name="Player" type="CharacterBody2D" unique_id=1763412074 groups=["Player"]]
 top_level = true
 scale = Vector2(0.07, 0.07)
 script = ExtResource("1_k53q1")
 bullet_scene = ExtResource("2_fhl08")
 
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=393581901]
+position = Vector2(14.285707, 21.428574)
+shape = SubResource("RectangleShape2D_r3u8s")
+
 [node name="Node2D" type="Node2D" parent="." unique_id=364565614 groups=["Player"]]
 top_level = true
 scale = Vector2(0.07, 0.07)
 script = ExtResource("8_00tjw")
 
-[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="." unique_id=526872653]
-polygon = PackedVector2Array(-85.71429, -42.857143, 114.28571, -42.857143, 114.28571, 14.285714, 28.571428, 14.285714, 28.571428, 42.857143, -14.285714, 42.857143, -42.857143, 85.71429, -85.71429, 85.71429, -100, 71.42857, -71.42857, 14.285714, -85.71429, 14.285714)
-
 [node name="HurtBox" type="Area2D" parent="." unique_id=1278070897 groups=["Player"]]
 scale = Vector2(0.07, 0.07)
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="HurtBox" unique_id=1202025982]
-position = Vector2(30.669678, -135.49457)
-scale = Vector2(15.764735, 15.215227)
-polygon = PackedVector2Array(-79.61817, -31.333761, 101.618164, -31.333761, 101.618164, 22.31818, 23.945444, 22.31818, 23.945444, 49.14415, -14.890914, 49.14415, -40.78182, 89.38311, -66.67272, 89.38311, -92.56363, 75.97012, -66.67272, 22.31818, -79.61817, 8.905195)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=2054943600]
+position = Vector2(178.57141, 357.14285)
+shape = SubResource("RectangleShape2D_h3wsx")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=2040237533]
 position = Vector2(11.999998, 19)
@@ -37,7 +43,7 @@ scale = Vector2(0.27265626, 0.2539063)
 texture = ExtResource("4_od3ui")
 
 [node name="Muzzle" type="Marker2D" parent="." unique_id=930635594]
-position = Vector2(114.28571, -14.285712)
+position = Vector2(114.28571, -14.285714)
 scale = Vector2(0.07, 0.07)
 
 [node name="MuzzleFlash" type="Sprite2D" parent="Muzzle" unique_id=1794206159]

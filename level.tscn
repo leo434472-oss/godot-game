@@ -225,6 +225,7 @@ one_shot = true
 autostart = true
 
 [node name="quit_button" type="Button" parent="HUD/UI" unique_id=2137996892]
+process_mode = 3
 layout_mode = 0
 offset_left = 935.0
 offset_top = 34.0
@@ -249,16 +250,21 @@ theme_override_font_sizes/font_size = 50
 [node name="GunChoiceMenu" type="Panel" parent="HUD/UI" unique_id=794686768]
 process_mode = 2
 visible = false
-layout_mode = 0
-offset_left = -21.0
-offset_top = 51.0
-offset_right = 19.0
-offset_bottom = 91.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="AwpOption" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=735846047]
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_right = 136.0
+offset_bottom = 100.0
+text = "Sniper rifle
+-Higher damage
+-Pierces ennemy
+-Slower fire rate "
 
 [node name="Ak47Option" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=295997496]
 layout_mode = 0
@@ -284,7 +290,7 @@ position = Vector2(1095, -500.375)
 shape = SubResource("RectangleShape2D_61boy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorders" unique_id=1663122176]
-position = Vector2(-31, 706)
+position = Vector2(-35.384617, 706.1539)
 shape = SubResource("RectangleShape2D_1ainy")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="WorldBorders" unique_id=737245569]

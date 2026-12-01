@@ -9,7 +9,7 @@ var total_kills: int = 0
 @onready var kill_label: Label = $HUD/UI/KillCount
 @onready var countdown: Label = $HUD/UI/StartCountdown
 @onready var countdown_time: Timer = $HUD/UI/Timer2
-@onready var gunchoice_menu: Control = $HUD/UI/PowerUpMenu
+@onready var gunchoice_menu: Control = $HUD/UI/GunChoiceMenu
 
 const enemy_normal_scene: PackedScene = preload("res://Ennemies/enemy_normal.tscn")
 const enemy_fast_scene: PackedScene = preload("res://Ennemies/enemy_fast.tscn")
@@ -182,6 +182,7 @@ func spawn_enemies():
 
 	if enemies_alive == 0:
 		new_wave()
+	await get_tree().create_timer(2, false).timeout 
 
 
 func update_enemies_to_spawn():
@@ -212,6 +213,7 @@ func new_wave():
 
 	
 	if waves % 2 == 0:
+		
 		gunchoice_menu.visible = true
 		get_tree().paused = true
 	else:
@@ -253,12 +255,9 @@ func _on_speed_up_pressed() -> void:
 
 
 func _on_awp_option_pressed() -> void:
-	pass # Replace with function body.
-
-
-func _on_ak_47_option_pressed() -> void:
-	pass # Replace with function body.
-
-
-func _on_shotgun_option_pressed() -> void:
-	pass # Replace with function body.
+		$".".texture = preload("res://awp.webp")		
+		$CollisionShape2D.shape.size = Vector2(60, 30) 
+		$HurtBox/CollisionShape2D.shape.size = Vector2(60, 30) 
+		Stats.damage+=40
+		$Muzzle/ShootSound.stream = preload("res://Sounds/awp_02.mp3")
+		$Muzzle/ReloadSound.stream = preload("res://Sounds/counter-strike-global-offensive-awp-reload-made-with-Voicemod.mp3")

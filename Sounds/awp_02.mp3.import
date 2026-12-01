@@ -13,7 +13,7 @@ dest_files=["res://.godot/imported/awp_02.mp3-e1000aee2d5161836a56223b566ae9e7.m
 [params]
 
 loop=false
-loop_offset=0
-bpm=0
+loop_offset=0.0
+bpm=0.0
 beat_count=0
 bar_beats=4
