@@ -255,9 +255,19 @@ func _on_speed_up_pressed() -> void:
 
 
 func _on_awp_option_pressed() -> void:
-		$".".texture = preload("res://awp.webp")		
-		$CollisionShape2D.shape.size = Vector2(60, 30) 
-		$HurtBox/CollisionShape2D.shape.size = Vector2(60, 30) 
-		Stats.damage+=40
-		$Muzzle/ShootSound.stream = preload("res://Sounds/awp_02.mp3")
-		$Muzzle/ReloadSound.stream = preload("res://Sounds/counter-strike-global-offensive-awp-reload-made-with-Voicemod.mp3")
+	
+	$Player/Sprite2D.texture = preload("res://awp.webp")
+	
+	$Player/CollisionShape2D.shape.size = Vector2(60, 30)
+	$Player/HurtBox/CollisionShape2D.shape.size = Vector2(60, 30)
+	
+	Stats.damage += 40
+	update_ui()
+	
+	$Player/Muzzle/ShootSound.stream = preload("res://Sounds/awp_02.mp3")
+	$Player/Muzzle/ReloadSound.stream = preload("res://Sounds/counter-strike-global-offensive-awp-reload-made-with-Voicemod.mp3") # Keep your full file path here!
+	
+	$HUD/UI/GunChoiceMenu.visible = false 
+	get_tree().paused = false
+	$EnemySpawnTimer.start()
+	spawn_enemies()
