@@ -261,7 +261,7 @@ func _on_awp_option_pressed() -> void:
 	$Player/CollisionShape2D.shape.size = Vector2(60, 30)
 	$Player/HurtBox/CollisionShape2D.shape.size = Vector2(60, 30)
 	
-	Stats.damage += 40
+	Stats.damage += 50
 	update_ui()
 	
 	$Player/Muzzle/ShootSound.stream = preload("res://Sounds/awp_02.mp3")
