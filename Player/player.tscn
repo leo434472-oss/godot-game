@@ -48,8 +48,8 @@ scale = Vector2(0.07, 0.07)
 
 [node name="MuzzleFlash" type="Sprite2D" parent="Muzzle" unique_id=1794206159]
 visible = false
-position = Vector2(100, 0)
-scale = Vector2(1.2187501, 1)
+position = Vector2(576.47455, -110.04079)
+scale = Vector2(20.250483, 16.193878)
 texture = ExtResource("5_fhl08")
 
 [node name="ShootSound" type="AudioStreamPlayer2D" parent="Muzzle" unique_id=1511321272]
