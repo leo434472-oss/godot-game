@@ -10,6 +10,7 @@ var speed: float
 var max_health: int
 var player_health: int 
 var is_reloading: bool = false 
+var canFire : bool = true
 @onready var camera: Camera2D = $Camera2D
 var regen_rate : float = 1
 func _ready() -> void:
@@ -55,24 +56,28 @@ func _unhandled_input(event: InputEvent) -> void:
 			reload()
 
 func shoot() -> void:
-	if bullet_left > 0:
-		bullet_left -= 1 
-		update_ammo_display()
-		showMuzzleFlash()
-		camera.apply_shake(1.0)
-		
-		$Muzzle/ShootSound.play()
-		var bullet = bullet_scene.instantiate()
-		get_tree().current_scene.add_child(bullet)
-		bullet.start(muzzle.global_position, global_rotation)
-	else:
-		reload()
+	if canFire == true:
+		if bullet_left > 0:
+			canFire = false
+			bullet_left -= 1 
+			update_ammo_display()
+			showMuzzleFlash()
+			camera.apply_shake(1.0)
+			
+			$Muzzle/ShootSound.play()
+			var bullet = bullet_scene.instantiate()
+			get_tree().current_scene.add_child(bullet)
+			bullet.start(muzzle.global_position, global_rotation)
+			await get_tree().create_timer(Stats.fireRate).timeout
+			canFire = true
+		else:
+			reload()
 
 func reload() -> void:
 	is_reloading = true
 	ammoCount.text = 'reloading...'
 	$Muzzle/ReloadSound.play()
-	await get_tree().create_timer(2).timeout
+	await get_tree().create_timer(Stats.reloadTime).timeout
 	
 	bullet_left = max_bullets
 	update_ammo_display()

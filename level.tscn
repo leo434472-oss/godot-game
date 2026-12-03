@@ -322,9 +322,12 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="AwpOption" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=735846047]
+visible = false
 layout_mode = 0
-offset_right = 136.0
-offset_bottom = 100.0
+offset_left = 461.0
+offset_top = 130.0
+offset_right = 916.0
+offset_bottom = 389.0
 text = "Sniper rifle
 -Higher damage
 -Pierces ennemy

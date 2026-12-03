@@ -5,7 +5,8 @@ var damage: int = 10
 var max_health: int = 100
 var bounce_count : int = 3
 var player_health : int
-
+var reloadTime : float = 3
+var fireRate : float = 0.5
 func _ready() -> void:
 	pass 
 

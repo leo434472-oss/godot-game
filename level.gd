@@ -260,7 +260,8 @@ func _on_awp_option_pressed() -> void:
 	
 	$Player/CollisionShape2D.shape.size = Vector2(60, 30)
 	$Player/HurtBox/CollisionShape2D.shape.size = Vector2(60, 30)
-	
+	Stats.reloadTime = 7
+	Stats.fireRate = 1.5
 	Stats.damage += 50
 	update_ui()
 	
