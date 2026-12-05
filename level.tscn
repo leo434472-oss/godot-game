@@ -26,9 +26,28 @@ size = Vector2(358.87488, 201.75)
 size = Vector2(205.43744, 270.875)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8cye3"]
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_size = 20
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2orkt"]
-bg_color = Color(0.8745098, 0.09803922, 0.21568628, 1)
+bg_color = Color(0.667304, 0.051215895, 0.15177429, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vf4ty"]
 bg_color = Color(0, 0, 0, 1)
@@ -183,6 +202,8 @@ offset_left = 414.0
 offset_top = 31.0
 offset_right = 754.0
 offset_bottom = 75.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("2_0b4ue")
 theme_override_font_sizes/font_size = 50
 theme_override_styles/background = SubResource("StyleBoxFlat_8cye3")
