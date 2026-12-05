@@ -7,6 +7,30 @@
 [ext_resource type="AudioStream" uid="uid://3mflqmmehmp0" path="res://Sounds/704134__entershift__beep-sound.mp3" id="3_glbon"]
 [ext_resource type="AudioStream" uid="uid://4amvlupexxxb" path="res://Sounds/MainMenuMusic.mp3" id="6_nlkkf"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_032qo"]
+bg_color = Color(0.20990813, 0.20990813, 0.20990801, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.64989704, 0.8738277, 0.57376647, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0r1o6"]
+bg_color = Color(0.20990813, 0.20990813, 0.20990801, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.63489956, 0.11690193, 0.15013921, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [node name="Main menu" type="Control" unique_id=1546883524]
 layout_mode = 3
 anchors_preset = 15
@@ -30,7 +54,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.4675247, 0.50200725, 0.48850602, 1)
+color = Color(0.7465654, 0.7744938, 0.76505804, 1)
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=374466228]
 layout_mode = 1
@@ -45,7 +69,7 @@ layout_mode = 2
 
 [node name="GameTitle" type="Label" parent="CenterContainer/VBoxContainer" unique_id=2066978215]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.45882353, 0, 0, 1)
+theme_override_colors/font_color = Color(0.75793123, 1.3235956e-06, 2.8878452e-07, 1)
 theme_override_fonts/font = ExtResource("2_7vrkn")
 theme_override_font_sizes/font_size = 150
 text = "Bounce that Boi"
@@ -55,56 +79,20 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.84712857, 0.9804687, 0.83077407, 1)
 theme_override_fonts/font = ExtResource("2_7vrkn")
 theme_override_font_sizes/font_size = 75
-text = "Start"
+theme_override_styles/normal = SubResource("StyleBoxFlat_032qo")
+text = "Start
+"
 script = ExtResource("3_fu7sn")
 
 [node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=183737260]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.5539315, 0, 0.109903075, 1)
+theme_override_colors/font_color = Color(0.8065822, 9.611711e-05, 0.17857954, 1)
 theme_override_colors/icon_normal_color = Color(0.292054, 6.882697e-05, 0.29947677, 1)
 theme_override_fonts/font = ExtResource("2_7vrkn")
 theme_override_font_sizes/font_size = 50
-text = "Quit"
-
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1472904166]
-visibility_layer = 2
-layout_mode = 0
-offset_left = 88.0
-offset_top = 160.0
-offset_right = 1545.0
-offset_bottom = 371.0
-mouse_filter = 2
-theme_override_colors/default_color = Color(0.68422776, 0.30422428, 0.25251213, 1)
-theme_override_fonts/normal_font = ExtResource("2_7vrkn")
-theme_override_font_sizes/normal_font_size = 150
-bbcode_enabled = true
-text = "[wave amp=50.0 freq=5.0 connected=1]Bounce that Boi[/wave]"
-
-[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=300273877]
-layout_mode = 0
-offset_left = 572.0
-offset_top = 420.0
-offset_right = 735.0
-offset_bottom = 506.0
-mouse_filter = 2
-theme_override_colors/default_color = Color(0.93333334, 0.14117648, 0.23137255, 1)
-theme_override_fonts/normal_font = ExtResource("2_7vrkn")
-theme_override_font_sizes/normal_font_size = 50
-bbcode_enabled = true
-text = "[wave amp=50.0 freq=5.0 connected=1]Quit[/wave]"
-
-[node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=2141750126]
-layout_mode = 0
-offset_left = 520.0
-offset_top = 328.0
-offset_right = 805.0
-offset_bottom = 434.0
-mouse_filter = 2
-theme_override_colors/default_color = Color(0.40784314, 0.88235295, 0.34509805, 1)
-theme_override_fonts/normal_font = ExtResource("2_7vrkn")
-theme_override_font_sizes/normal_font_size = 75
-bbcode_enabled = true
-text = "[wave amp=50.0 freq=5.0 connected=1]Start[/wave]"
+theme_override_styles/normal = SubResource("StyleBoxFlat_0r1o6")
+text = "Quit
+"
 
 [node name="MenuSound" type="AudioStreamPlayer" parent="." unique_id=706244947]
 stream = ExtResource("6_nlkkf")

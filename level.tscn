@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bfjof2mhugqhp" path="res://Player/player.tscn" id="2_1ainy"]
 [ext_resource type="FontFile" uid="uid://bysc47c2iiipm" path="res://Fonts/Game Paused DEMO.otf" id="2_oi3di"]
 [ext_resource type="Script" uid="uid://c15kdf70uw8e6" path="res://button.gd" id="3_0b4ue"]
+[ext_resource type="AudioStream" uid="uid://cdm7vw5kc42v2" path="res://the_mountain-retro-game-593063.mp3" id="4_8cye3"]
 [ext_resource type="Texture2D" uid="uid://d18dd24358aic" path="res://HealthUpIcon.png" id="4_km5ld"]
 [ext_resource type="Texture2D" uid="uid://bilvkpx1j4sok" path="res://SpeedUpIcon1.png" id="6_i2t4f"]
 [ext_resource type="AudioStream" uid="uid://b042pgsld2iys" path="res://Sounds/Grenade3.wav" id="7_n6hdu"]
@@ -39,15 +40,15 @@ shadow_size = 20
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2orkt"]
 bg_color = Color(0.667304, 0.051215895, 0.15177429, 1)
-border_width_left = 10
+border_width_left = 5
 border_width_top = 10
-border_width_right = 10
+border_width_right = 5
 border_width_bottom = 10
 border_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vf4ty"]
 bg_color = Color(0, 0, 0, 1)
@@ -369,6 +370,12 @@ shape = SubResource("RectangleShape2D_1ainy")
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=751613839]
 zoom = Vector2(4, 4)
+
+[node name="GameMusic" type="AudioStreamPlayer2D" parent="Player/Camera2D2" unique_id=119630216]
+scale = Vector2(9.285714, 9.285714)
+stream = ExtResource("4_8cye3")
+volume_db = -14.793
+parameters/looping = true
 
 [connection signal="pressed" from="HUD/UI/UpgradeButtons/DamageUp" to="." method="_on_damage_up_pressed"]
 [connection signal="pressed" from="HUD/UI/UpgradeButtons/HealthUp" to="." method="_on_health_up_pressed"]

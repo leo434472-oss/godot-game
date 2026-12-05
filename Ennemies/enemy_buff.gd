@@ -8,7 +8,7 @@ func _ready() -> void:
 func take_damage(amount: int) -> void:
 	enemy_buff_health -= amount
 	modulate = Color.RED
-	await get_tree().create_timer(0.1).timeout
+	await get_tree().create_timer(1).timeout
 	modulate = Color.WHITE
 	if enemy_buff_health <= 0:
 		die()
