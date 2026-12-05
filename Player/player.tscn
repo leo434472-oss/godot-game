@@ -56,7 +56,7 @@ texture = ExtResource("5_fhl08")
 position = Vector2(1826.5919, 167.34695)
 scale = Vector2(0.07, 0.07)
 stream = ExtResource("6_vtle1")
-volume_db = 3.914
+volume_db = -6.845
 
 [node name="ReloadSound" type="AudioStreamPlayer2D" parent="Muzzle" unique_id=343917044]
 position = Vector2(1622.5103, 167.34695)

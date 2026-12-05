@@ -45,5 +45,6 @@ volume_db = -10.107
 position = Vector2(-17.821781, 0)
 scale = Vector2(0.15, 0.15)
 target_position = Vector2(20, 0)
+collision_mask = 2
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

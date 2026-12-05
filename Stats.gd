@@ -7,6 +7,7 @@ var bounce_count : int = 3
 var player_health : int
 var reloadTime : float = 3
 var fireRate : float = 0.5
+var BulletSpeed : int = 250
 func _ready() -> void:
 	pass 
 

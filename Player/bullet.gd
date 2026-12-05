@@ -6,7 +6,7 @@ var bounces: int = 0
 
 @onready var ray: RayCast2D = $RayCast2D
 
-@export var bullet_speed: float = 500
+var bullet_speed = Stats.BulletSpeed
 @export var damage: int
 
 

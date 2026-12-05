@@ -110,6 +110,7 @@ func upgrade_speed():
 
 
 func _ready() -> void:
+	$Player/Camera2D2/GameMusic.play()
 	update_current_health()
 	update_ui()
 	update_upgrade_price()
