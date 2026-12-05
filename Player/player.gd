@@ -5,7 +5,7 @@ var is_dead: bool = false
 @onready var ammoCount : Label = $"../HUD/UI/AmmoCount"
 @onready var muzzleFlash : Sprite2D = $Muzzle/MuzzleFlash
 var bullet_left : int = 15
-var max_bullets : int = 15
+var max_bullets = Stats.BulletCount
 var speed: float
 var max_health: int
 var player_health: int 
