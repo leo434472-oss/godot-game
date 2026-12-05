@@ -3,12 +3,12 @@
 [ext_resource type="Script" uid="uid://b6ifj0g5m3j4x" path="res://level.gd" id="1_u52ul"]
 [ext_resource type="FontFile" uid="uid://cu01fv3voudwi" path="res://Fonts/PixelPurl.ttf" id="2_0b4ue"]
 [ext_resource type="PackedScene" uid="uid://bfjof2mhugqhp" path="res://Player/player.tscn" id="2_1ainy"]
+[ext_resource type="Texture2D" uid="uid://5ve3lqbkhpmg" path="res://UntitledArtwork2.png" id="2_i2t4f"]
 [ext_resource type="FontFile" uid="uid://bysc47c2iiipm" path="res://Fonts/Game Paused DEMO.otf" id="2_oi3di"]
 [ext_resource type="Script" uid="uid://c15kdf70uw8e6" path="res://button.gd" id="3_0b4ue"]
 [ext_resource type="Texture2D" uid="uid://d18dd24358aic" path="res://HealthUpIcon.png" id="4_km5ld"]
 [ext_resource type="Texture2D" uid="uid://bilvkpx1j4sok" path="res://SpeedUpIcon1.png" id="6_i2t4f"]
 [ext_resource type="AudioStream" uid="uid://b042pgsld2iys" path="res://Sounds/Grenade3.wav" id="7_n6hdu"]
-[ext_resource type="Texture2D" uid="uid://bsv2cq118kbxd" path="res://Backroundv1.webp" id="8_km5ld"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0r1o6"]
 size = Vector2(203.0769, 224.61539)
@@ -118,9 +118,9 @@ script = ExtResource("1_u52ul")
 
 [node name="Backround" type="Sprite2D" parent="." unique_id=1504705555]
 texture_filter = 1
-position = Vector2(1077.0001, 705)
-scale = Vector2(1.4042969, 1.4947916)
-texture = ExtResource("8_km5ld")
+position = Vector2(1270.7694, -46.15385)
+scale = Vector2(3.757, 4)
+texture = ExtResource("2_i2t4f")
 
 [node name="Buldings" type="StaticBody2D" parent="Backround" unique_id=1040933526]
 position = Vector2(12.81781, -806.3833)
@@ -139,7 +139,7 @@ scale = Vector2(0.99999976, 1)
 shape = SubResource("RectangleShape2D_i2t4f")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="Backround/Buldings" unique_id=348848791]
-position = Vector2(308.84583, 907.29803)
+position = Vector2(552.769, 1273.0673)
 scale = Vector2(0.9999998, 1)
 shape = SubResource("RectangleShape2D_8cye3")
 
@@ -368,7 +368,7 @@ shape = SubResource("RectangleShape2D_1ainy")
 [node name="Player" parent="." unique_id=1763412074 instance=ExtResource("2_1ainy")]
 
 [node name="Camera2D2" type="Camera2D" parent="Player" unique_id=751613839]
-zoom = Vector2(4, 4)
+zoom = Vector2(3, 3)
 
 [connection signal="pressed" from="HUD/UI/UpgradeButtons/DamageUp" to="." method="_on_damage_up_pressed"]
 [connection signal="pressed" from="HUD/UI/UpgradeButtons/HealthUp" to="." method="_on_health_up_pressed"]
