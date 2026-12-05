@@ -145,10 +145,7 @@ func spawn_enemies():
 
 	for i in range(enemy_normal_to_spawn):
 		var enemy_normal = enemy_normal_scene.instantiate()
-		enemy_normal.position = Vector2(
-			randf_range(500, 640),
-			randf_range(0, 1080)
-		)
+		enemy_normal.position = Vector2($NormalSpawnPoint.global_position)
 
 		await get_tree().create_timer(2).timeout
 		add_child(enemy_normal)
@@ -157,10 +154,7 @@ func spawn_enemies():
 
 	for j in range(enemy_fast_to_spawn):
 		var enemy_fast = enemy_fast_scene.instantiate()
-		enemy_fast.position = Vector2(
-			randf_range(500, 640),
-			randf_range(0, 1080)
-		)
+		enemy_fast.position = Vector2($FastSpawnPoint.global_position)
 
 		await get_tree().create_timer(3).timeout
 		add_child(enemy_fast)
@@ -169,10 +163,7 @@ func spawn_enemies():
 
 	for h in range(enemy_buff_to_spawn):
 		var enemy_buff = enemy_buff_scene.instantiate()
-		enemy_buff.position = Vector2(
-			randf_range(500, 640),
-			randf_range(0, 1080)
-		)
+		enemy_buff.position = Vector2($BuffSpawnPoint.global_position)
 
 		await get_tree().create_timer(5).timeout
 		add_child(enemy_buff)
