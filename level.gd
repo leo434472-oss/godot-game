@@ -265,3 +265,43 @@ func _on_awp_option_pressed() -> void:
 	get_tree().paused = false
 	$EnemySpawnTimer.start()
 	spawn_enemies()
+
+func _on_shotgun_option_pressed()-> void:
+	
+	$Player/Sprite2D.texture = preload("res://shotgun.webp")
+	
+	$Player/CollisionShape2D.shape.size = Vector2(60, 30)
+	$Player/HurtBox/CollisionShape2D.shape.size = Vector2(60, 30)
+	Stats.BulletSpeed
+	Stats.reloadTime = 4
+	Stats.fireRate = 1.5
+	Stats.damage += 20
+	update_ui()
+	
+	$Player/Muzzle/ShootSound.stream = preload("res://pump-shotgun-fortnite-loud.mp3")
+	$Player/Muzzle/ReloadSound.stream = preload("res://reload-gun-sound_CpHCnmK.mp3") 
+	
+	$HUD/UI/GunChoiceMenu.visible = false 
+	get_tree().paused = false
+	$EnemySpawnTimer.start()
+	spawn_enemies()
+
+func _on_ak47_option_pressed()-> void:
+	
+	$Player/Sprite2D.texture = preload("res://ak47.webp")
+	
+	$Player/CollisionShape2D.shape.size = Vector2(60, 30)
+	$Player/HurtBox/CollisionShape2D.shape.size = Vector2(60, 30)
+	Stats.BulletSpeed
+	Stats.reloadTime = 4
+	Stats.fireRate = 1.5
+	Stats.damage += 20
+	update_ui()
+	
+	$Player/Muzzle/ShootSound.stream = preload("res://Sprites/tiro-ak-47-csgo-amplificado.mp3")
+	$Player/Muzzle/ReloadSound.stream = preload("res://Sprites/reload-ak-47-made-with-Voicemod.mp3") 
+	
+	$HUD/UI/GunChoiceMenu.visible = false 
+	get_tree().paused = false
+	$EnemySpawnTimer.start()
+	spawn_enemies()
