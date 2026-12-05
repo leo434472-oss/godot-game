@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cxsticbb6u2yt"]
 
 [ext_resource type="Script" uid="uid://b0vkpgsqho2v0" path="res://Ennemies/enemy_buff.gd" id="1_lrwj3"]
-[ext_resource type="Texture2D" uid="uid://dyvpxxwe5ewww" path="res://Sprites/Rond_noir-removebg-preview.png" id="2_lrwj3"]
+[ext_resource type="Texture2D" uid="uid://du7l4jhyg8w2g" path="res://BuffFinal.webp" id="2_lrwj3"]
 [ext_resource type="AudioStream" uid="uid://b042pgsld2iys" path="res://Sounds/Grenade3.wav" id="3_lrwj3"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_onrkg"]
@@ -15,8 +15,8 @@ collision_mask = 2
 script = ExtResource("1_lrwj3")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1891681812]
-position = Vector2(-1, -1)
-scale = Vector2(0.1230346, 0.11613475)
+position = Vector2(-1, 6)
+scale = Vector2(0.039713547, 0.032552086)
 texture = ExtResource("2_lrwj3")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=247657339]

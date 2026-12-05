@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://byqgb63ea2wwn"]
 
 [ext_resource type="Script" uid="uid://cjjvx4cqmhqa2" path="res://Ennemies/enemy_fast.gd" id="1_hwwyw"]
-[ext_resource type="Texture2D" uid="uid://dtguhj4wu07gs" path="res://Enemy_base.png" id="2_hwwyw"]
+[ext_resource type="Texture2D" uid="uid://btcapplubinoh" path="res://FastFinal.webp" id="2_k4xy2"]
 [ext_resource type="AudioStream" uid="uid://b042pgsld2iys" path="res://Sounds/Grenade3.wav" id="2_v4xms"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_onrkg"]
-radius = 39.0
+radius = 19.354837
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_032qo"]
-radius = 42.0
+radius = 16.281889
 
 [node name="enemy_fast" type="CharacterBody2D" unique_id=1136318364]
 scale = Vector2(0.31, 0.31)
@@ -16,9 +16,9 @@ collision_mask = 2
 script = ExtResource("1_hwwyw")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1891681812]
-position = Vector2(-2.49, 0)
+position = Vector2(3.2258065, 9.67742)
 scale = Vector2(0.04637097, 0.04637097)
-texture = ExtResource("2_hwwyw")
+texture = ExtResource("2_k4xy2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=247657339]
 shape = SubResource("CircleShape2D_onrkg")
