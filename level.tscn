@@ -378,10 +378,10 @@ grow_vertical = 2
 
 [node name="AwpOption" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=735846047]
 layout_mode = 0
-offset_left = 461.0
-offset_top = 130.0
-offset_right = 916.0
-offset_bottom = 389.0
+offset_left = 435.0
+offset_top = 109.0
+offset_right = 683.0
+offset_bottom = 278.0
 text = "Sniper rifle
 -Higher damage
 -Pierces ennemy
@@ -389,13 +389,19 @@ text = "Sniper rifle
 
 [node name="Ak47Option" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=295997496]
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 295.0
+offset_top = 154.0
+offset_right = 405.0
+offset_bottom = 212.0
+text = "Ak47"
 
 [node name="ShotgunOption" type="Button" parent="HUD/UI/GunChoiceMenu" unique_id=1581852701]
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 157.0
+offset_top = 149.0
+offset_right = 267.0
+offset_bottom = 195.0
+text = "Shotgun"
 
 [node name="EnemySpawnTimer" type="Timer" parent="." unique_id=1709929050]
 wait_time = 5.0
