@@ -11,19 +11,19 @@
 [ext_resource type="Texture2D" uid="uid://bsv2cq118kbxd" path="res://Backroundv1.webp" id="8_km5ld"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0r1o6"]
-size = Vector2(204.99997, 226.99997)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_km5ld"]
-size = Vector2(218.26321, 177.49998)
+size = Vector2(203.0769, 224.61539)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i2t4f"]
-size = Vector2(237.74997, 177.49998)
+size = Vector2(230.76938, 173.84612)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8cye3"]
-size = Vector2(358.87488, 201.75)
+size = Vector2(358.46176, 201.53851)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2orkt"]
-size = Vector2(205.43744, 270.875)
+size = Vector2(203.07669, 264.6154)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_km5ld"]
+size = Vector2(227.49579, 186.57933)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8cye3"]
 border_width_left = 10
@@ -129,49 +129,29 @@ collision_layer = 3
 collision_mask = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Backround/Buldings" unique_id=6219766]
-position = Vector2(-387.49994, 658.875)
+position = Vector2(-388.84637, 658.83655)
+scale = Vector2(0.9999998, 1)
 shape = SubResource("RectangleShape2D_0r1o6")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="Backround/Buldings" unique_id=2002509661]
-position = Vector2(-359.74994, 908.625)
-shape = SubResource("RectangleShape2D_km5ld")
-
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="Backround/Buldings" unique_id=180390660]
-position = Vector2(-52.875, 919.375)
+position = Vector2(-53.461914, 916.5288)
+scale = Vector2(0.99999976, 1)
 shape = SubResource("RectangleShape2D_i2t4f")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="Backround/Buldings" unique_id=348848791]
-position = Vector2(310.5625, 908.5)
+position = Vector2(308.84583, 907.29803)
+scale = Vector2(0.9999998, 1)
 shape = SubResource("RectangleShape2D_8cye3")
 
 [node name="CollisionShape2D5" type="CollisionShape2D" parent="Backround/Buldings" unique_id=962186550]
-position = Vector2(386.71875, 675.8125)
+position = Vector2(386.53796, 674.2212)
+scale = Vector2(0.99999976, 1)
 shape = SubResource("RectangleShape2D_2orkt")
-
-[node name="CollisionShape2D6" type="CollisionShape2D" parent="Backround/Buldings" unique_id=1149264538]
-position = Vector2(-387.49994, 658.875)
-scale = Vector2(0.94, 0.94)
-shape = SubResource("RectangleShape2D_0r1o6")
 
 [node name="CollisionShape2D7" type="CollisionShape2D" parent="Backround/Buldings" unique_id=615966113]
-position = Vector2(-360.10876, 908.62494)
-scale = Vector2(0.93999994, 0.94)
+position = Vector2(-361.92328, 911.14417)
+scale = Vector2(0.93999976, 0.94)
 shape = SubResource("RectangleShape2D_km5ld")
-
-[node name="CollisionShape2D8" type="CollisionShape2D" parent="Backround/Buldings" unique_id=598850079]
-position = Vector2(-52.875, 919.375)
-scale = Vector2(0.94, 0.94)
-shape = SubResource("RectangleShape2D_i2t4f")
-
-[node name="CollisionShape2D9" type="CollisionShape2D" parent="Backround/Buldings" unique_id=1226081377]
-position = Vector2(310.5625, 908.5)
-scale = Vector2(0.94, 0.94)
-shape = SubResource("RectangleShape2D_8cye3")
-
-[node name="CollisionShape2D10" type="CollisionShape2D" parent="Backround/Buldings" unique_id=1874748044]
-position = Vector2(386.71875, 675.8125)
-scale = Vector2(0.94, 0.94)
-shape = SubResource("RectangleShape2D_2orkt")
 
 [node name="EnemyDeathSound" type="AudioStreamPlayer2D" parent="." unique_id=1856540282]
 position = Vector2(500, 500)
@@ -296,10 +276,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 599.0
-offset_top = 127.0
-offset_right = 1134.0
-offset_bottom = 362.0
+offset_left = -267.5
+offset_top = -117.5
+offset_right = 267.5
+offset_bottom = 117.5
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_fonts/font = ExtResource("2_0b4ue")
